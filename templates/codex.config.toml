@@ -1,0 +1,14 @@
+# OpenAI Codex CLI configuration template for ThinkAPI
+# Official guide: https://thinkapi.ai/zh/docs/codex
+#
+# Place relevant sections in ~/.codex/config.toml and export THINKAPI_API_KEY in your shell:
+#   export THINKAPI_API_KEY="sk-ThinkAPI_xxxxxxxx"
+
+model_provider = "thinkapi"
+model = "<model-id>"
+
+[model_providers.thinkapi]
+name = "ThinkAPI"
+base_url = "<your-thinkapi-root-url>/v1"
+env_key = "THINKAPI_API_KEY"
+wire_api = "responses"

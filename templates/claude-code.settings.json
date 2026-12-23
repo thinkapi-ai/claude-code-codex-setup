@@ -1,0 +1,6 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "<your-thinkapi-root-url>",
+    "ANTHROPIC_AUTH_TOKEN": "sk-ThinkAPI_xxxxxxxx"
+  }
+}
