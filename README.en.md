@@ -31,9 +31,11 @@ cd claude-code-codex-setup
 ./scripts/verify-setup.sh --live
 ```
 
-## Official Client Guides
+## Official Client & Troubleshooting Guides
 
-- [Clients Overview](https://thinkapi.ai/en/docs/clients) · [Claude Code](https://thinkapi.ai/en/docs/claude-code) · [Codex](https://thinkapi.ai/en/docs/codex) · [CC Switch](https://thinkapi.ai/en/docs/cc-switch) · [TRAE](https://thinkapi.ai/en/docs/trae) · [Qoder](https://thinkapi.ai/en/docs/qoder) · [WorkBuddy](https://thinkapi.ai/en/docs/workbuddy)
+- **Screenshot Walkthroughs**: [Clients Overview](https://thinkapi.ai/en/docs/clients) · [Claude Code](https://thinkapi.ai/en/docs/claude-code) · [Codex](https://thinkapi.ai/en/docs/codex) · [CC Switch](https://thinkapi.ai/en/docs/cc-switch) · [TRAE](https://thinkapi.ai/en/docs/trae) · [Qoder](https://thinkapi.ai/en/docs/qoder) · [WorkBuddy](https://thinkapi.ai/en/docs/workbuddy)
+- **Copy-Ready Tool & Error Guides**: [All Guides](https://thinkapi.ai/en/guides) · [OpenClaw](https://thinkapi.ai/en/guides/openclaw) · [OpenCode](https://thinkapi.ai/en/guides/opencode) · [Cursor](https://thinkapi.ai/en/guides/cursor) · [Cline / Roo Code](https://thinkapi.ai/en/guides/cline) · [Gemini CLI](https://thinkapi.ai/en/guides/gemini-cli) · [Claude Code 401/403/404/429 Troubleshooting](https://thinkapi.ai/en/guides/claude-code-429-401-troubleshooting)
+- **Pricing & LLM Index**: [Public Models & Pricing](https://thinkapi.ai/en/pricing) · [AI Coding Agents Solution](https://thinkapi.ai/en/solutions/coding-agents) · [`llms.txt`](https://thinkapi.ai/llms.txt)
 
 ## Tests
 

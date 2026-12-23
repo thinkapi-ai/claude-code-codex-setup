@@ -78,6 +78,9 @@ cd claude-code-codex-setup
 | **TRAE / TRAE CN** | OpenAI 兼容 | `<API_ROOT>/v1` | [环境变量模板](./templates/openai-compatible.env.example) · [官方教程](https://thinkapi.ai/zh/docs/trae) |
 | **Qoder** | OpenAI 兼容 | `<API_ROOT>/v1` | [环境变量模板](./templates/openai-compatible.env.example) · [官方教程](https://thinkapi.ai/zh/docs/qoder) |
 | **WorkBuddy** | 原生 / OpenAI 兼容 | 参考文档 | [官方教程](https://thinkapi.ai/zh/docs/workbuddy) |
+| **OpenClaw / OpenCode** | Anthropic / OpenAI Responses | 按协议区分是否带 `/v1` | [OpenClaw](https://thinkapi.ai/zh/guides/openclaw) · [OpenCode](https://thinkapi.ai/zh/guides/opencode) |
+| **Cursor / Cline / Roo Code** | Anthropic / OpenAI 兼容 | Anthropic 不加 `/v1`，OpenAI 加 `/v1` | [Cursor](https://thinkapi.ai/zh/guides/cursor) · [Cline / Roo Code](https://thinkapi.ai/zh/guides/cline) |
+| **Gemini CLI / Cherry Studio** | Gemini 原生 / 多协议 | Gemini 不加 `/v1` | [Gemini CLI](https://thinkapi.ai/zh/guides/gemini-cli) · [Cherry Studio](https://thinkapi.ai/zh/guides/cherry-studio) |
 
 ---
 
@@ -91,6 +94,7 @@ cd claude-code-codex-setup
 
 ## 相关入口
 
-- **立即注册 ThinkAPI**：[thinkapi.ai/auth/register](https://thinkapi.ai/auth/register)
-- **24 小时实时服务状态**：[thinkapi.ai/zh/status](https://thinkapi.ai/zh/status)
-- **故障排查与工单**：[故障排查文档](https://thinkapi.ai/zh/docs/troubleshooting) · [提交工单](https://thinkapi.ai/app/tickets?new=1) · QQ 交流群 `1121735697` · 邮箱 `support@thinkapi.ai`
+- **公开模型目录与价格（免登录）**：[thinkapi.ai/zh/pricing](https://thinkapi.ai/zh/pricing) · [AI 编程工具统一接入方案](https://thinkapi.ai/zh/solutions/coding-agents)
+- **高频报错排查**：[Claude Code 401/403/404/429 与缓存失效排查清单](https://thinkapi.ai/zh/guides/claude-code-429-401-troubleshooting) · [故障排查文档](https://thinkapi.ai/zh/docs/troubleshooting)
+- **立即注册 & 实时状态**：[thinkapi.ai/auth/register](https://thinkapi.ai/auth/register) · [24h 服务状态](https://thinkapi.ai/zh/status) · [合作返利计划](https://thinkapi.ai/zh/partners)
+- **AI 机读索引 & 支持**：[`llms.txt`](https://thinkapi.ai/llms.txt) · [提交工单](https://thinkapi.ai/app/tickets?new=1) · QQ 交流群 `1121735697` · 邮箱 `support@thinkapi.ai`
